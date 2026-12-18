@@ -1,6 +1,6 @@
 [package]
 name = "starkom-koalabear"
-version = "2.0.0"
+version = "2.0.1"
 description = "Starkom's implementation of the KoalaBear field."
 license = "Apache-2.0"
 repository = "https://github.com/libernet-xyz/koalabear.git"
@@ -14,9 +14,9 @@ all-features = true
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-anyhow = "1.0.104"
-getrandom = "0.4.3"
+anyhow = "1.0.105"
+getrandom = "0.4.4"
 primitive-types = "0.14.0"
 rand_core = "0.10.1"
-starkom-ff = "5.0.2"
+starkom-ff = "5.0.4"
 subtle = "2.6.1"
